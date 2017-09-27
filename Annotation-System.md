@@ -1,4 +1,4 @@
-**Overview of User Roles in ESTC21:**
+### **Overview of User Roles in ESTC21:**
 
 The four roles include admin, bibliographer, scholar, and user. Depending on their role, users have different capabilities within ESTC21. 
 
